@@ -3,7 +3,7 @@
 <h1 align="center">Scanoo</h1>
 
 <p align="center">
-裝在手機上的文件掃描器，加上一個私人 PDF 文件庫。<br>
+裝在手機上的文件掃描器，加上一個私人的 PDF 收納空間「掃描屋」。<br>
 檔案、密碼、文字辨識都在你的裝置上完成：不用註冊帳號，也不會上傳到任何伺服器。
 </p>
 
@@ -20,7 +20,7 @@
 
 <table align="center">
 <tr>
-<td align="center"><img src="docs/screenshots/library.png" width="190" alt="文件庫首頁"><br><sub>文件庫：自動分類、即將到期</sub></td>
+<td align="center"><img src="docs/screenshots/library.png" width="190" alt="掃描屋首頁"><br><sub>掃描屋：自動分類、即將到期</sub></td>
 <td align="center"><img src="docs/screenshots/crop.png" width="190" alt="自動找紙張四角"><br><sub>掃描：自動找紙張四角</sub></td>
 <td align="center"><img src="docs/screenshots/share.png" width="190" alt="分享時遮蔽個資"><br><sub>分享：自動遮蔽個資</sub></td>
 <td align="center"><img src="docs/screenshots/tools.png" width="190" alt="PDF 工具"><br><sub>17 種 PDF 工具，不上傳</sub></td>
@@ -75,11 +75,11 @@
 
 不需要 AI、不需要網路。在合成的「泡水、揉皺」測試頁上，文字辨識正確率從 82.4% 提高到 99.5%（含照片的頁面 83.1% → 98.4%，照片本身幾乎不變）；原本就平整的頁面不會被改動。
 
-## 文件庫
+## 掃描屋
 
 <table>
 <tr>
-<td align="center"><img src="docs/screenshots/library.png" width="200" alt="文件庫"><br><sub>自動分類、即將到期</sub></td>
+<td align="center"><img src="docs/screenshots/library.png" width="200" alt="掃描屋"><br><sub>自動分類、即將到期</sub></td>
 <td align="center"><img src="docs/screenshots/detail.png" width="200" alt="文件詳細頁"><br><sub>有密碼的檔案直接打開</sub></td>
 <td align="center"><img src="docs/screenshots/library-dark.png" width="200" alt="深色模式"><br><sub>跟著手機自動切換深色</sub></td>
 </tr>
@@ -90,7 +90,7 @@
 - **即將到期**：抓出繳費期限、到期日，可加入行事曆提醒
 - **擋下重複檔案**：同一份檔案再匯入一次會提醒你
 - **同名文件先問你**：檔名一樣、內容不同時，可選兩份都保留、用新的取代舊的（類別、備註和自己加的提醒都保留），或不要存入
-- **問文件庫**：用一句話找文件與段落，例如「租約押金多少」，會列出出處與頁碼
+- **問掃描屋**：用一句話找文件與段落，例如「租約押金多少」，會列出出處與頁碼
 
 ## 閱讀與標記
 
