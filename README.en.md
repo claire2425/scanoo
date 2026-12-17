@@ -12,7 +12,11 @@ Your files, passwords and text recognition all stay on your device. No account, 
 <p align="center">Try it now: <b><a href="https://app.scanoo.workers.dev">app.scanoo.workers.dev</a></b><br>
 No sign-up. Just open it and start scanning. Add it to your Home Screen and it works offline too.</p>
 
-<p align="center"><a href="README.md">中文</a> · <b>English</b></p>
+<div align="center" markdown="1">
+
+[中文](README.md) · **English**
+
+</div>
 
 <table align="center">
 <tr>
@@ -38,18 +42,19 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 | **Due dates, found for you** | Scanoo spots payment due dates and expiration dates in your documents and lists them under “Due soon”. One tap adds a reminder to your phone’s calendar. US dates, written-out dates and Taiwan’s ROC dates all work. |
 | **Remember where the paper is** | Note where you keep the paper copy, like “second drawer in the study”, and find it with search later. |
 | **See what changed** | Two versions of the same document, like this year’s lease and next year’s, are paired automatically so you can see every changed sentence. |
-| **Offline, and only on your phone** | Scan, search and share with no connection. Turn on App lock to encrypt everything with your own passcode. |
+| **Offline, and only on your phone** | Scan, search and share with no connection. (Text recognition, compression and a few other features download what they need over the internet the first time you use them.) Turn on App lock to encrypt everything with your own passcode. |
 
 ## Scanning
 
 - **Auto-crop**: Scanoo finds the four corners of the page and fixes the perspective, so crooked shots come out straight. Your fingers on the edge won’t throw it off, and several receipts in one photo each become their own page.
-- **Hands-free camera**: it takes the shot when the picture is steady, sharp and on a new page, so scanning a stack never gives you duplicates.
+- **Live camera**: it takes the shot by itself when the picture is steady, sharp and on a new page, so scanning a stack never gives you duplicates.
 - **Quality check right away**: you get a heads-up if a page is blurry, too dark, has glare, shows your finger or is cut off.
-- **Color**: Original, Auto, Remove shadows, Grayscale, Black & white, Warm, Cool and Vintage, plus brightness and contrast. Auto keeps the color of colored paper, and Black & white keeps even thin serif strokes crisp.
+- **Color**: Original, Auto-enhance, Remove shadows, Grayscale, Black & white, Warm, Cool and Vintage, plus brightness and contrast. Auto-enhance keeps the color of colored paper, and Black & white keeps even thin serif strokes crisp.
 - **Remove shadows**: gets rid of hand and phone shadows and uneven lighting, while small text stays solid black and photos and red stamps keep their color.
-- **Erase colored ink**: removes blue and red pen and highlighter, and keeps printed black text, pencil and the text under the highlighter.
+- **Remove colored ink**: removes blue and red pen and highlighter, and keeps printed black text, pencil and the text under the highlighter.
 - **Edit page by page**: retake, crop, rotate, reorder or delete, and mark up with pen, highlighter or text.
 - **Save as**: PDF (original size, A4 or Letter) or JPG.
+- **Tested in detail**: 9 common kinds of documents (receipts, notebooks, colored forms, highlighted pages, Chinese book pages and more) were each checked with all 8 color filters. Even text under a highlighter can be recognized.
 
 ### Flatten wrinkles
 
@@ -65,10 +70,10 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 ## Your library
 
 - **Sorted for you**: Bills & receipts, Banking & investments, Taxes, Insurance, Health & medical, Contracts & legal, School & work and Travel & tickets. You can add your own categories and folders too.
-- **Search everything**: forgot what you named a file? Type any words from inside it. Scans are read on your phone (English and Traditional Chinese), so their text is searchable too. Each result shows the page and the lines around your words, and one tap opens the document right on that page. You can search for several words at once.
+- **Search everything**: forgot what you named a file? Type any words from inside it. Scans are read on your phone (English and Traditional Chinese), so their text is searchable too. Each result shows the page and the lines around your words, and one tap opens the document right on that page. You can search for several words at once, and amounts match with or without thousands separators (1234 finds 1,234).
 - **Due soon**: payment due dates and expiration dates, with one-tap calendar reminders.
 - **No duplicates**: Scanoo lets you know if you import the same file twice.
-- **Same name? It asks first**: keep both, replace the old one (its category, notes and reminders carry over) or skip it.
+- **Same name? It asks first**: keep both, replace the old one (its category, memo and the reminders you added carry over) or skip it.
 - **Ask your library**: ask in plain words, like “How much was the security deposit?”, and get the matching passages with the document and page.
 
 ## Reading and marking up
@@ -83,6 +88,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 - **Read like a real PDF reader**: scroll page by page, pinch or double-tap to zoom, and tap the page number to jump to any page.
 - **Bookmarks, highlights, pen and notes**: swipe across text to highlight it, draw with a pen or highlighter, and stick notes on the page.
 - **Find it later**: highlighted text and notes show up in library search, and “My marks” takes you straight to the page.
+- **Marks stay with their page**: delete, reorder or rotate pages with “Organize pages”, and your highlights, drawings and notes move with the page they’re on.
 - **Share with your marks**: you can include your highlights, drawings and notes on the pages when you share.
 
 ## Sharing
@@ -97,7 +103,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 |---|---|
 | Organize | Merge, Split, Organize pages, Rotate |
 | Add to pages | Sign & fill, Page numbers, Watermark, Crop pages |
-| Passwords & repair | Add a password (AES-256), Remove a password, Compress, Repair a damaged PDF |
+| Passwords & repair | Add password (AES-256), Remove password, Compress, Repair PDF |
 | Convert | Searchable PDF (text recognition), Extract text, PDF to images, Images to PDF, Compress & convert images |
 
 - Everything runs on your phone. Nothing is uploaded.
@@ -108,6 +114,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 
 - Your documents live only on your device. We don’t have servers, and we can’t see any of your files.
 - No account, no ads, no tracking.
+- Data leaves your phone only when you share or export something yourself, or when you add your own Anthropic API key in Settings and use the optional “Answer with Claude”.
 - See the [privacy policy](privacy.en.md).
 
 ## Language

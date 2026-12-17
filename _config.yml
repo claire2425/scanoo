@@ -1,0 +1,17 @@
+title: Scanoo
+lang: zh-TW
+locale: zh_TW
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      title: Scanoo
+  - scope:
+      path: "README.en.md"
+    values:
+      title: Scanoo
+      locale: en_US
+  - scope:
+      path: "privacy.en.md"
+    values:
+      locale: en_US
