@@ -38,7 +38,7 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 | **Redact before you share** | Scanoo finds Social Security numbers, ID numbers, phone numbers, emails, addresses, account and card numbers, and birthdays. Pick what to black out. The hidden text is actually removed, not just covered with a black box. |
 | **Flatten wrinkles (no AI)** | For paper that got wet or crumpled: Scanoo removes crease shadows and water stains, straightens curved lines of text, and leaves photos alone. |
 | **17 PDF tools, all on your phone** | Merge, split, sign, page numbers, watermarks, passwords, repair, searchable PDFs and more. You get the same kind of tools as iLovePDF, and your files never leave your phone. |
-| **Compression that doesn’t touch quality** | In lossless mode, every page comes out pixel-for-pixel identical to the original. Only the file gets smaller. Need to email or upload under a size limit? “Smallest file” shrinks scans and photos much further. If a file won’t get smaller, Scanoo tells you whether photos or fonts are taking up the space. |
+| **Compression that doesn’t touch quality** | In lossless mode, every page comes out pixel-for-pixel identical to the original. Only the file gets smaller. For long scans that are mostly text, “Text document” turns the text crisp black and the paper white, and makes the file much smaller (an 8-page, 25 MB scan comes out around 1.2 MB) while staying sharp when you zoom in. Need to email or upload under a size limit? “Smallest file” shrinks scans and photos much further. If a file won’t get smaller, Scanoo tells you whether photos or fonts are taking up the space. |
 | **Due dates, found for you** | Scanoo spots payment due dates and expiration dates in your documents and lists them under “Due soon”. One tap adds a reminder to your phone’s calendar. US dates, written-out dates and Taiwan’s ROC dates all work. |
 | **Remember where the paper is** | Note where you keep the paper copy, like “second drawer in the study”, and find it with search later. |
 | **See what changed** | Two versions of the same document, like this year’s lease and next year’s, are paired automatically so you can see every changed sentence. |
@@ -49,7 +49,7 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 - **Auto-crop**: Scanoo finds the four corners of the page and fixes the perspective, so crooked shots come out straight. Your fingers on the edge won’t throw it off, and several receipts in one photo each become their own page.
 - **Live camera**: it takes the shot by itself when the picture is steady, sharp and on a new page, so scanning a stack never gives you duplicates.
 - **Quality check right away**: you get a heads-up if a page is blurry, too dark, has glare, shows your finger or is cut off.
-- **Color**: Original, Auto-enhance, Remove shadows, Grayscale, Black & white, Warm, Cool and Vintage, plus brightness and contrast. Auto-enhance keeps the color of colored paper, and Black & white keeps even thin serif strokes crisp.
+- **Color**: Original, Auto-enhance, Remove shadows, Grayscale, Black & white, Warm, Cool and Vintage, plus brightness and contrast. Auto-enhance keeps the color of colored paper, and Black & white keeps even thin serif strokes crisp. When text is small or a little blurry, Black & white enlarges the page first, so letters stay sharp when you zoom in.
 - **Remove shadows**: gets rid of hand and phone shadows and uneven lighting, while small text stays solid black and photos and red stamps keep their color.
 - **Remove colored ink**: removes blue and red pen and highlighter, and keeps printed black text, pencil and the text under the highlighter.
 - **Edit page by page**: retake, crop, rotate, reorder or delete, and mark up with pen, highlighter or text.
@@ -69,7 +69,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 
 ## Your library
 
-- **Sorted for you**: Bills & receipts, Banking & investments, Taxes, Insurance, Health & medical, Contracts & legal, School & work and Travel & tickets. You can add your own categories and folders too.
+- **Sorted for you**: Bills & receipts, Banking & investments, Taxes, Insurance, Health & medical, Contracts & legal, School & work and Travel & tickets. You can add your own categories and folders too, and when you have lots of folders, just type to find one.
 - **Search everything**: forgot what you named a file? Type any words from inside it. Scans are read on your phone (English and Traditional Chinese), so their text is searchable too. Each result shows the page and the lines around your words, and one tap opens the document right on that page. You can search for several words at once, and amounts match with or without thousands separators (1234 finds 1,234).
 - **Due soon**: payment due dates and expiration dates, with one-tap calendar reminders.
 - **No duplicates**: Scanoo lets you know if you import the same file twice.
