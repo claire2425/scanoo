@@ -7,7 +7,7 @@
 檔案、密碼、文字辨識都在你的裝置上完成：不用註冊帳號，也不會上傳到任何伺服器。
 </p>
 
-<p align="center"><b>開發中，預計上架 Google Play</b></p>
+<p align="center"><b>開發中，預計不久後上架</b></p>
 
 <table align="center">
 <tr>
