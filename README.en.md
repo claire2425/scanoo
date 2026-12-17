@@ -4,7 +4,7 @@
 
 <p align="center">
 A document scanner for your phone, with a private PDF library built in.<br>
-Your files, passwords and text recognition all stay on your device. No account, and nothing gets uploaded.
+Your files, passwords and text recognition all stay on your device. No account, and nothing gets uploaded unless you choose to back up to your own Google Drive.
 </p>
 
 <p align="center"><b>In development and launching soon</b></p>
@@ -43,6 +43,7 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 | **Remember where the paper is** | Note where you keep the paper copy, like “second drawer in the study”, and find it with search later. |
 | **See what changed** | Two versions of the same document, like this year’s lease and next year’s, are paired automatically so you can see every changed sentence. |
 | **Offline, and only on your phone** | Scan, search and share with no connection. (Text recognition, compression and a few other features download what they need over the internet the first time you use them.) Turn on App lock to encrypt everything with your own passcode. |
+| **Back up to your own Google Drive (optional)** | Connect it in Settings and your documents are backed up as regular PDFs in a “Scanoo” folder in your Drive, so you can open them on a computer too. Short on space? Keep documents only in Drive and they download when you open them. On a new phone, connect the same account to add them back. Files go straight from your phone to your Drive, never through us. |
 
 ## Scanning
 
@@ -113,9 +114,9 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 
 ## Your data and privacy
 
-- Your documents live only on your device. We don’t have servers, and we can’t see any of your files.
+- Your documents live on your device (and in your own Google Drive, if you choose to back up). We don’t have servers, and we can’t see any of your files.
 - No account, no ads, no tracking.
-- Data leaves your phone only when you share or export something yourself, or when you add your own Anthropic API key in Settings and use the optional “Answer with Claude”.
+- Data leaves your phone only when you share or export something yourself, back up to Google Drive, or add your own Anthropic API key in Settings and use the optional “Answer with Claude”.
 - See the [privacy policy](privacy.en.md).
 
 ## Language
