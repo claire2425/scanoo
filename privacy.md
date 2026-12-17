@@ -47,4 +47,4 @@ Scanoo（以下稱「本 App」）的設計原則是：**你的文件只屬於�
 
 ## 聯絡我們
 
-對本政策有任何問題，請到 <https://github.com/claire2425/scanvault-intro/issues> 留言。
+對本政策有任何問題，請到 <https://github.com/claire2425/scanoo/issues> 留言。

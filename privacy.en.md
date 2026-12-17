@@ -47,4 +47,4 @@ If this policy changes, we’ll update this page and the effective date above.
 
 ## Contact
 
-If you have questions about this policy, please open an issue at <https://github.com/claire2425/scanvault-intro/issues>.
+If you have questions about this policy, please open an issue at <https://github.com/claire2425/scanoo/issues>.
