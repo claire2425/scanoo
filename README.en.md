@@ -86,6 +86,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 </table>
 
 - **Read like a real PDF reader**: scroll page by page, pinch or double-tap to zoom, and tap the page number to jump to any page.
+- **Choose your page layout**: scroll vertically, scroll horizontally, or view one whole page at a time and swipe to turn pages. Scanoo remembers your choice.
 - **Bookmarks, highlights, pen and notes**: swipe across text to highlight it, draw with a pen or highlighter, and stick notes on the page.
 - **Find it later**: highlighted text and notes show up in library search, and “My marks” takes you straight to the page.
 - **Marks stay with their page**: delete, reorder or rotate pages with “Organize pages”, and your highlights, drawings and notes move with the page they’re on.
