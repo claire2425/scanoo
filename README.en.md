@@ -1,0 +1,127 @@
+<p align="center"><img src="docs/icon.png" width="88" alt=""></p>
+
+<h1 align="center">Scanoo</h1>
+
+<p align="center">
+A document scanner for your phone, with a private PDF library built in.<br>
+Your files, passwords and text recognition all stay on your device. No account, and nothing gets uploaded.
+</p>
+
+<p align="center"><b>In development and launching soon</b></p>
+
+<p align="center">Try it now: <b><a href="https://app.scanoo.workers.dev">app.scanoo.workers.dev</a></b><br>
+No sign-up. Just open it and start scanning. Add it to your Home Screen and it works offline too.</p>
+
+<p align="center"><a href="README.md">中文</a> · <b>English</b></p>
+
+<table align="center">
+<tr>
+<td align="center"><img src="docs/screenshots/en/library.png" width="190" alt="Your library"><br><sub>Library: sorted for you, with what’s due soon</sub></td>
+<td align="center"><img src="docs/screenshots/en/reader.png" width="190" alt="Reading with highlights"><br><sub>Read, highlight and take notes</sub></td>
+<td align="center"><img src="docs/screenshots/en/share.png" width="190" alt="Redact before sharing"><br><sub>Share: personal info redacted for you</sub></td>
+<td align="center"><img src="docs/screenshots/en/tools.png" width="190" alt="PDF tools"><br><sub>17 PDF tools, nothing uploaded</sub></td>
+</tr>
+</table>
+
+## Highlights
+
+Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-page scanning, color filters and PDF export. It also does a few things most scanner apps don’t:
+
+| Feature | What it does |
+|---|---|
+| **Enter a PDF password once** | Bank statements and insurance policies often come password-protected. Type the password once when you import, and Scanoo remembers it. You never have to enter it again to open or search the file. |
+| **Share without the password** | When you share, Scanoo can remove the password so the other person can open the file right away. Text and links still work, and your own copy stays encrypted. |
+| **Redact before you share** | Scanoo finds Social Security numbers, ID numbers, phone numbers, emails, addresses, account and card numbers, and birthdays. Pick what to black out. The hidden text is actually removed, not just covered with a black box. |
+| **Flatten wrinkles (no AI)** | For paper that got wet or crumpled: Scanoo removes crease shadows and water stains, straightens curved lines of text, and leaves photos alone. |
+| **17 PDF tools, all on your phone** | Merge, split, sign, page numbers, watermarks, passwords, repair, searchable PDFs and more. You get the same kind of tools as iLovePDF, and your files never leave your phone. |
+| **Compression that doesn’t touch quality** | In lossless mode, every page comes out pixel-for-pixel identical to the original. Only the file gets smaller. |
+| **Due dates, found for you** | Scanoo spots payment due dates and expiration dates in your documents and lists them under “Due soon”. One tap adds a reminder to your phone’s calendar. US dates, written-out dates and Taiwan’s ROC dates all work. |
+| **Remember where the paper is** | Note where you keep the paper copy, like “second drawer in the study”, and find it with search later. |
+| **See what changed** | Two versions of the same document, like this year’s lease and next year’s, are paired automatically so you can see every changed sentence. |
+| **Offline, and only on your phone** | Scan, search and share with no connection. Turn on App lock to encrypt everything with your own passcode. |
+
+## Scanning
+
+- **Auto-crop**: Scanoo finds the four corners of the page and fixes the perspective, so crooked shots come out straight. Your fingers on the edge won’t throw it off, and several receipts in one photo each become their own page.
+- **Hands-free camera**: it takes the shot when the picture is steady, sharp and on a new page, so scanning a stack never gives you duplicates.
+- **Quality check right away**: you get a heads-up if a page is blurry, too dark, has glare, shows your finger or is cut off.
+- **Color**: Original, Auto, Remove shadows, Grayscale, Black & white, Warm, Cool and Vintage, plus brightness and contrast. Auto keeps the color of colored paper, and Black & white keeps even thin serif strokes crisp.
+- **Remove shadows**: gets rid of hand and phone shadows and uneven lighting, while small text stays solid black and photos and red stamps keep their color.
+- **Erase colored ink**: removes blue and red pen and highlighter, and keeps printed black text, pencil and the text under the highlighter.
+- **Edit page by page**: retake, crop, rotate, reorder or delete, and mark up with pen, highlighter or text.
+- **Save as**: PDF (original size, A4 or Letter) or JPG.
+
+### Flatten wrinkles
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/flat-before.png" width="300" alt="Before flattening"><br><sub>Before: creases, water stains, curved lines</sub></td>
+<td align="center"><img src="docs/screenshots/flat-after.png" width="300" alt="After flattening"><br><sub>After (actual output)</sub></td>
+</tr>
+</table>
+
+It needs no AI and no internet. On our soaked-and-crumpled test pages, text recognition accuracy went from 82.4% to 99.5% (83.1% → 98.4% on pages with photos, and the photos were left almost unchanged). Pages that are already flat aren’t touched.
+
+## Your library
+
+- **Sorted for you**: Bills & receipts, Banking & investments, Taxes, Insurance, Health & medical, Contracts & legal, School & work and Travel & tickets. You can add your own categories and folders too.
+- **Search everything**: forgot what you named a file? Type any words from inside it. Scans are read on your phone (English and Traditional Chinese), so their text is searchable too. Each result shows the page and the lines around your words, and one tap opens the document right on that page. You can search for several words at once.
+- **Due soon**: payment due dates and expiration dates, with one-tap calendar reminders.
+- **No duplicates**: Scanoo lets you know if you import the same file twice.
+- **Same name? It asks first**: keep both, replace the old one (its category, notes and reminders carry over) or skip it.
+- **Ask your library**: ask in plain words, like “How much was the security deposit?”, and get the matching passages with the document and page.
+
+## Reading and marking up
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/en/reader.png" width="200" alt="Reader"><br><sub>Highlights, pen and notes on the page</sub></td>
+<td align="center"><img src="docs/screenshots/en/marks.png" width="200" alt="My marks"><br><sub>All your marks in one list</sub></td>
+</tr>
+</table>
+
+- **Read like a real PDF reader**: scroll page by page, pinch or double-tap to zoom, and tap the page number to jump to any page.
+- **Bookmarks, highlights, pen and notes**: swipe across text to highlight it, draw with a pen or highlighter, and stick notes on the page.
+- **Find it later**: highlighted text and notes show up in library search, and “My marks” takes you straight to the page.
+- **Share with your marks**: you can include your highlights, drawings and notes on the pages when you share.
+
+## Sharing
+
+- **Remove the password**: the other person can open it right away. Text stays selectable and links keep working.
+- **Redact personal info**: tick items one by one or draw boxes on the page yourself. Redacted text is really gone, so it can’t be copied or searched.
+- **Compress at the same time**: smaller file, same content.
+
+## PDF tools
+
+| Group | Tools |
+|---|---|
+| Organize | Merge, Split, Organize pages, Rotate |
+| Add to pages | Sign & fill, Page numbers, Watermark, Crop pages |
+| Passwords & repair | Add a password (AES-256), Remove a password, Compress, Repair a damaged PDF |
+| Convert | Searchable PDF (text recognition), Extract text, PDF to images, Images to PDF, Compress & convert images |
+
+- Everything runs on your phone. Nothing is uploaded.
+- Page numbers, watermarks and signatures are layered on top, so the original text stays selectable and searchable.
+- Every result is checked before you get it. If something’s wrong, Scanoo stops and your original stays as it was.
+
+## Your data and privacy
+
+- Your documents live only on your device. We don’t have servers, and we can’t see any of your files.
+- No account, no ads, no tracking.
+- See the [privacy policy](privacy.en.md).
+
+## Language
+
+Scanoo comes in English and Traditional Chinese. It follows your phone’s language, and you can switch in Settings.
+
+## Limitations
+
+- Flatten wrinkles only fixes text lines that curve up and down. It can’t undo folded-over corners, holes or ink that ran in water.
+- Text recognition runs on your phone, so handwriting and very small or blurry text may not come out right.
+- Categories and dates are detected by rules. They won’t always be right, and you can change them anytime.
+- “Sign & fill” adds a visible signature image. It isn’t a certificate-based digital signature.
+- There’s no PDF to Word/PowerPoint/Excel, PDF/A or translation.
+
+---
+
+© 2026 claire2425. All rights reserved. This page describes the product and contains no code. Please don’t copy or redistribute its text or images without permission.
