@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icon.png" width="88" alt=""></p>
 
-<h1 align="center">掃描文件庫 ScanVault</h1>
+<h1 align="center">Scanoo</h1>
 
 <p align="center">
 裝在手機上的文件掃描器，加上一個私人 PDF 文件庫。<br>
