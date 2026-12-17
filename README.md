@@ -9,6 +9,9 @@
 
 <p align="center"><b>開發中，預計不久後上架</b></p>
 
+<p align="center">現在就能試用：<b><a href="https://app.scanoo.workers.dev">app.scanoo.workers.dev</a></b><br>
+不用註冊，打開就能掃描。可以加入手機主畫面，沒有網路也能用。</p>
+
 <table align="center">
 <tr>
 <td align="center"><img src="docs/screenshots/library.png" width="190" alt="文件庫首頁"><br><sub>文件庫：自動分類、即將到期</sub></td>
