@@ -10,8 +10,10 @@ defaults:
       path: "README.en.md"
     values:
       title: Scanoo
+      lang: en
       locale: en_US
   - scope:
       path: "privacy.en.md"
     values:
+      lang: en
       locale: en_US
