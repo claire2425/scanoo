@@ -107,7 +107,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 | Organize | Merge, Split, Organize pages, Rotate |
 | Add to pages | Sign & fill, Page numbers, Watermark, Crop pages |
 | Passwords & repair | Add password (AES-256), Remove password, Compress, Repair PDF |
-| Convert | Searchable PDF (text recognition), Extract text, PDF to Word (editable, with an “Easy to edit” and a “Keep the layout” option), PDF to images, Images to PDF, Compress & convert images |
+| Convert | Searchable PDF (text recognition), Extract text, PDF to Word (editable, with an “Easy to edit” and a “Closest to the original” option), PDF to images, Images to PDF, Compress & convert images |
 
 - Everything runs on your phone. Nothing is uploaded.
 - Page numbers, watermarks and signatures are layered on top, so the original text stays selectable and searchable.
