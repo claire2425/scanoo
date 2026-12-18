@@ -23,7 +23,7 @@
 <td align="center"><img src="docs/screenshots/library.png" width="190" alt="掃描屋首頁"><br><sub>掃描屋：自動分類、即將到期</sub></td>
 <td align="center"><img src="docs/screenshots/crop.png" width="190" alt="自動找紙張四角"><br><sub>掃描：自動找紙張四角</sub></td>
 <td align="center"><img src="docs/screenshots/share.png" width="190" alt="分享時遮蔽個資"><br><sub>分享：自動遮蔽個資</sub></td>
-<td align="center"><img src="docs/screenshots/tools.png" width="190" alt="PDF 工具"><br><sub>17 種 PDF 工具，不上傳</sub></td>
+<td align="center"><img src="docs/screenshots/tools.png" width="190" alt="PDF 工具"><br><sub>18 種 PDF 工具，不上傳</sub></td>
 </tr>
 </table>
 
@@ -37,7 +37,7 @@
 | **分享出去自動沒有密碼** | 分享時移除密碼，對方打開不用輸入，文字、連結都還在；你庫裡的原檔保持加密。 |
 | **分享前遮蔽個資** | 自動找出身分證字號、手機、Email、地址、帳號、卡號、生日，勾選後塗黑。被遮住的文字是真的被移除，不是蓋一塊黑色而已。 |
 | **撫平皺褶（不用 AI）** | 泡水、揉皺的紙：去掉摺痕陰影和水漬，把彎掉的文字行拉直，照片保持原樣。 |
-| **17 種 PDF 工具都在手機上完成** | 合併、分割、簽名、頁碼、浮水印、加密、修復、可搜尋 PDF 等，類似 iLovePDF，但檔案不離開手機。 |
+| **18 種 PDF 工具都在手機上完成** | 合併、分割、簽名、頁碼、浮水印、加密、修復、可搜尋 PDF、PDF 轉 Word 等，類似 iLovePDF，但檔案不離開手機。 |
 | **不上傳、畫質不變的壓縮** | 「無損」模式壓完的每一頁和原檔逐像素相同。整份都是字、頁數很多的掃描檔，選「文字文件」：字變成清晰的黑字、紙變白，檔案小很多（8 頁 25 MB 的掃描檔壓到約 1.2 MB），放大看字也清楚。要寄信或上傳、有大小限制時，可以選「小檔案」；壓不小時也會告訴你是照片還是字型佔空間。 |
 | **紙本發票自動對獎** | 掃發票上的 QR Code，號碼、日期、金額、店家都記下來，依兌獎月份整理。開獎後打開 App 就自動對獎，中獎會提醒你，並寫好最晚哪天、去哪裡領。 |
 | **保固夾** | 家電、3C 的發票和保固卡拍下來放在一起，記下保固到哪一天、型號、正本收在哪裡。快到期前會提醒你，送修時打開就能分享。 |
@@ -127,7 +127,7 @@
 
 <table>
 <tr>
-<td align="center"><img src="docs/screenshots/tools.png" width="220" alt="PDF 工具"><br><sub>17 種工具</sub></td>
+<td align="center"><img src="docs/screenshots/tools.png" width="220" alt="PDF 工具"><br><sub>18 種工具</sub></td>
 <td align="center"><img src="docs/screenshots/sign.png" width="220" alt="簽名與加註"><br><sub>簽名、日期直接放在頁面上</sub></td>
 <td align="center"><img src="docs/screenshots/compress.png" width="220" alt="壓縮 PDF"><br><sub>壓縮：1.5 MB → 139 KB</sub></td>
 </tr>
@@ -138,7 +138,7 @@
 | 整理 | 合併、分割、整理頁面、旋轉 |
 | 加上內容 | 簽名與加註、頁碼、浮水印、裁切頁面 |
 | 密碼與修復 | 加上密碼（AES-256）、移除密碼、壓縮、修復 PDF |
-| 轉換 | 可搜尋 PDF（文字辨識）、擷取文字、PDF 轉圖片、圖片轉 PDF、圖片壓縮、轉檔 |
+| 轉換 | 可搜尋 PDF（文字辨識）、擷取文字、PDF 轉 Word（可以改字，分「好改」和「照原樣」兩種）、PDF 轉圖片、圖片轉 PDF、圖片壓縮、轉檔 |
 
 - 全部在手機上執行，檔案不會上傳
 - 頁碼、浮水印、簽名只疊在原頁上，原本的文字仍然可以選取、搜尋
@@ -194,7 +194,8 @@
 - 自動分類與日期擷取依規則判斷，不保證百分之百正確，可隨時手動修改
 - 發票要打開 App 才會對獎，App 關著時不會主動通知；手機條碼等載具裡的電子發票不會自動匯入
 - 「簽名與加註」是看得到的簽名圖，不是有憑證的數位簽章
-- 不提供 PDF 轉 Word／PowerPoint／Excel、PDF/A 與翻譯
+- 不提供 Word 轉 PDF、PDF 轉 PowerPoint／Excel、PDF/A 與翻譯
+- PDF 轉 Word 會盡量照原本的版面，但字型會換成 Word 有的字型，複雜的版面不會完全一樣；流程圖、圖表和轉了方向的字會留成圖片，掃描的頁面靠文字辨識，可能有錯字
 
 ---
 

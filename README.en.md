@@ -23,7 +23,7 @@ No sign-up. Just open it and start scanning. Add it to your Home Screen and it w
 <td align="center"><img src="docs/screenshots/en/library.png" width="190" alt="Your library"><br><sub>Library: sorted for you, with what’s due soon</sub></td>
 <td align="center"><img src="docs/screenshots/en/reader.png" width="190" alt="Reading with highlights"><br><sub>Read, highlight and take notes</sub></td>
 <td align="center"><img src="docs/screenshots/en/share.png" width="190" alt="Redact before sharing"><br><sub>Share: personal info redacted for you</sub></td>
-<td align="center"><img src="docs/screenshots/en/tools.png" width="190" alt="PDF tools"><br><sub>17 PDF tools, nothing uploaded</sub></td>
+<td align="center"><img src="docs/screenshots/en/tools.png" width="190" alt="PDF tools"><br><sub>18 PDF tools, nothing uploaded</sub></td>
 </tr>
 </table>
 
@@ -39,7 +39,7 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 | **Flatten wrinkles (no AI)** | For paper that got wet or crumpled: Scanoo removes crease shadows and water stains, straightens curved lines of text, and leaves photos alone. |
 | **Taiwan receipt lottery, checked for you** | Scan the QR code on a Taiwanese paper receipt (統一發票). Scanoo keeps the number, date, amount and store, sorted by draw period. After each draw, open the app and it checks every receipt for you, then tells you which ones won and when and where to claim. |
 | **Warranties in one place** | Keep the receipt and warranty card for your appliances and gadgets together, with the end date, model and where the original is kept. You get a reminder before the warranty ends, and can share it all when you send something for repair. |
-| **17 PDF tools, all on your phone** | Merge, split, sign, page numbers, watermarks, passwords, repair, searchable PDFs and more. You get the same kind of tools as iLovePDF, and your files never leave your phone. |
+| **18 PDF tools, all on your phone** | Merge, split, sign, page numbers, watermarks, passwords, repair, searchable PDFs, PDF to Word and more. You get the same kind of tools as iLovePDF, and your files never leave your phone. |
 | **Compression that doesn’t touch quality** | In lossless mode, every page comes out pixel-for-pixel identical to the original. Only the file gets smaller. For long scans that are mostly text, “Text document” turns the text crisp black and the paper white, and makes the file much smaller (an 8-page, 25 MB scan comes out around 1.2 MB) while staying sharp when you zoom in. Need to email or upload under a size limit? “Smallest file” shrinks scans and photos much further. If a file won’t get smaller, Scanoo tells you whether photos or fonts are taking up the space. |
 | **Due dates, found for you** | Scanoo spots payment due dates and expiration dates in your documents and lists them under “Due soon”. One tap adds a reminder to your phone’s calendar. US dates, written-out dates and Taiwan’s ROC dates all work. |
 | **Remember where the paper is** | Note where you keep the paper copy, like “second drawer in the study”, and find it with search later. |
@@ -107,7 +107,7 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 | Organize | Merge, Split, Organize pages, Rotate |
 | Add to pages | Sign & fill, Page numbers, Watermark, Crop pages |
 | Passwords & repair | Add password (AES-256), Remove password, Compress, Repair PDF |
-| Convert | Searchable PDF (text recognition), Extract text, PDF to images, Images to PDF, Compress & convert images |
+| Convert | Searchable PDF (text recognition), Extract text, PDF to Word (editable, with an “Easy to edit” and a “Keep the layout” option), PDF to images, Images to PDF, Compress & convert images |
 
 - Everything runs on your phone. Nothing is uploaded.
 - Page numbers, watermarks and signatures are layered on top, so the original text stays selectable and searchable.
@@ -163,7 +163,8 @@ Scanoo comes in English and Traditional Chinese. It follows your phone’s langu
 - Categories and dates are detected by rules. They won’t always be right, and you can change them anytime.
 - Receipts are checked when you open the app. Scanoo can’t notify you while it’s closed, and e-receipts saved to a mobile barcode or membership card aren’t imported.
 - “Sign & fill” adds a visible signature image. It isn’t a certificate-based digital signature.
-- There’s no PDF to Word/PowerPoint/Excel, PDF/A or translation.
+- There’s no Word to PDF, PDF to PowerPoint/Excel, PDF/A or translation.
+- PDF to Word keeps the layout as close as it can, but fonts are swapped for ones Word has and complex layouts won’t match exactly. Diagrams, charts and rotated text stay as pictures, and scanned pages rely on text recognition, which can make mistakes.
 
 ---
 
