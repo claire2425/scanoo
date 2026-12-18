@@ -37,6 +37,7 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 | **Share without the password** | When you share, Scanoo can remove the password so the other person can open the file right away. Text and links still work, and your own copy stays encrypted. |
 | **Redact before you share** | Scanoo finds Social Security numbers, ID numbers, phone numbers, emails, addresses, account and card numbers, and birthdays. Pick what to black out. The hidden text is actually removed, not just covered with a black box. |
 | **Flatten wrinkles (no AI)** | For paper that got wet or crumpled: Scanoo removes crease shadows and water stains, straightens curved lines of text, and leaves photos alone. |
+| **Taiwan receipt lottery, checked for you** | Scan the QR code on a Taiwanese paper receipt (統一發票). Scanoo keeps the number, date, amount and store, sorted by draw period. After each draw, open the app and it checks every receipt for you, then tells you which ones won and when and where to claim. |
 | **17 PDF tools, all on your phone** | Merge, split, sign, page numbers, watermarks, passwords, repair, searchable PDFs and more. You get the same kind of tools as iLovePDF, and your files never leave your phone. |
 | **Compression that doesn’t touch quality** | In lossless mode, every page comes out pixel-for-pixel identical to the original. Only the file gets smaller. For long scans that are mostly text, “Text document” turns the text crisp black and the paper white, and makes the file much smaller (an 8-page, 25 MB scan comes out around 1.2 MB) while staying sharp when you zoom in. Need to email or upload under a size limit? “Smallest file” shrinks scans and photos much further. If a file won’t get smaller, Scanoo tells you whether photos or fonts are taking up the space. |
 | **Due dates, found for you** | Scanoo spots payment due dates and expiration dates in your documents and lists them under “Due soon”. One tap adds a reminder to your phone’s calendar. US dates, written-out dates and Taiwan’s ROC dates all work. |
@@ -111,9 +112,26 @@ It needs no AI and no internet. On our soaked-and-crumpled test pages, text reco
 - Page numbers, watermarks and signatures are layered on top, so the original text stays selectable and searchable.
 - Every result is checked before you get it. If something’s wrong, Scanoo stops and your original stays as it was.
 
+## Taiwan receipt lottery
+
+Scan your paper receipts whenever you get them and Scanoo keeps the record. You don’t have to check them one by one after the draw.
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/en/invoice.png" width="220" alt="Taiwan receipt lottery"><br><sub>Sorted by draw period, checked after each draw</sub></td>
+</tr>
+</table>
+
+- **Scan once**: point the camera at the QR code on the left of the receipt. The number, date, amount, store and items are saved. You can also pick photos or type a receipt in.
+- **Sorted by draw period**: one period every two months, with how many receipts and how much you spent.
+- **Checked after each draw**: open the app after the draw date and it checks every receipt. Winners are marked, and the Receipts tab shows a red dot.
+- **How to claim**: the last day to claim, and where. NT$200 and NT$1,000 prizes can be claimed at convenience stores; NT$4,000 and up at a bank.
+- Store names and winning numbers come from the Ministry of Finance’s open data. Your receipts stay on your phone.
+
 ## Your data and privacy
 
-- Your documents live only on your device. We don’t have servers, and we can’t see any of your files.
+- Your documents live only on your device. We don’t run servers that store user data, and we can’t see any of your files.
+- When you use receipts, the app gets the winning numbers from Scanoo’s server and looks up store names by the store’s tax ID. Your receipt numbers and amounts never leave your phone.
 - No account, no ads, no tracking.
 - Data leaves your phone only when you share or export something yourself, or when you add your own Anthropic API key in Settings and use the optional “Answer with Claude”.
 - See the [privacy policy](privacy.en.md).
@@ -127,6 +145,7 @@ Scanoo comes in English and Traditional Chinese. It follows your phone’s langu
 - Flatten wrinkles only fixes text lines that curve up and down. It can’t undo folded-over corners, holes or ink that ran in water.
 - Text recognition runs on your phone, so handwriting and very small or blurry text may not come out right.
 - Categories and dates are detected by rules. They won’t always be right, and you can change them anytime.
+- Receipts are checked when you open the app. Scanoo can’t notify you while it’s closed, and e-receipts saved to a mobile barcode or membership card aren’t imported.
 - “Sign & fill” adds a visible signature image. It isn’t a certificate-based digital signature.
 - There’s no PDF to Word/PowerPoint/Excel, PDF/A or translation.
 
