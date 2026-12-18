@@ -38,6 +38,7 @@ Scanoo does everything you’d expect from a scanner app: auto-cropping, multi-p
 | **Redact before you share** | Scanoo finds Social Security numbers, ID numbers, phone numbers, emails, addresses, account and card numbers, and birthdays. Pick what to black out. The hidden text is actually removed, not just covered with a black box. |
 | **Flatten wrinkles (no AI)** | For paper that got wet or crumpled: Scanoo removes crease shadows and water stains, straightens curved lines of text, and leaves photos alone. |
 | **Taiwan receipt lottery, checked for you** | Scan the QR code on a Taiwanese paper receipt (統一發票). Scanoo keeps the number, date, amount and store, sorted by draw period. After each draw, open the app and it checks every receipt for you, then tells you which ones won and when and where to claim. |
+| **Warranties in one place** | Keep the receipt and warranty card for your appliances and gadgets together, with the end date, model and where the original is kept. You get a reminder before the warranty ends, and can share it all when you send something for repair. |
 | **17 PDF tools, all on your phone** | Merge, split, sign, page numbers, watermarks, passwords, repair, searchable PDFs and more. You get the same kind of tools as iLovePDF, and your files never leave your phone. |
 | **Compression that doesn’t touch quality** | In lossless mode, every page comes out pixel-for-pixel identical to the original. Only the file gets smaller. For long scans that are mostly text, “Text document” turns the text crisp black and the paper white, and makes the file much smaller (an 8-page, 25 MB scan comes out around 1.2 MB) while staying sharp when you zoom in. Need to email or upload under a size limit? “Smallest file” shrinks scans and photos much further. If a file won’t get smaller, Scanoo tells you whether photos or fonts are taking up the space. |
 | **Due dates, found for you** | Scanoo spots payment due dates and expiration dates in your documents and lists them under “Due soon”. One tap adds a reminder to your phone’s calendar. US dates, written-out dates and Taiwan’s ROC dates all work. |
@@ -127,6 +128,21 @@ Scan your paper receipts whenever you get them and Scanoo keeps the record. You 
 - **Checked after each draw**: open the app after the draw date and it checks every receipt. Winners are marked, and the Receipts tab shows a red dot.
 - **How to claim**: the last day to claim, and where. NT$200 and NT$1,000 prizes can be claimed at convenience stores; NT$4,000 and up at a bank.
 - Store names and winning numbers come from the Ministry of Finance’s open data. Your receipts stay on your phone.
+
+## Warranties
+
+Bought an appliance or a gadget? Photograph the receipt, warranty card and manual and keep them in Warranties, so you don’t have to dig for them when something breaks.
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/en/warranty.png" width="220" alt="Warranties"><br><sub>The ones ending soon come first</sub></td>
+</tr>
+</table>
+
+- **Add it your way**: take photos, pick them from your library, choose a PDF (like an emailed receipt), or use a document that’s already in Scanoo. You can also add one from a receipt’s details.
+- **End date worked out for you**: enter the purchase date and how long the warranty lasts (6 months to 5 years), or type the end date yourself.
+- **Reminders**: warranties show up under “Due soon” 45 days before they end. Add one to your phone’s calendar and you’re reminded 30 days and 7 days ahead.
+- **Where the original is**: most brands accept a copy of the receipt, but some need the original warranty card. Mark “Keep the original warranty card” and note where you put it.
 
 ## Your data and privacy
 
