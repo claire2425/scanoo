@@ -9,8 +9,7 @@ Your files, passwords and text recognition all stay on your device. No account, 
 
 <p align="center"><b>In development and launching soon</b></p>
 
-<p align="center">Try it now: <b><a href="https://app.scanoo.workers.dev">app.scanoo.workers.dev</a></b><br>
-No sign-up. Just open it and start scanning. Add it to your Home Screen and it works offline too.</p>
+<p align="center">The web version is open to invited testers only for now. You can download Scanoo once it launches.</p>
 
 <div align="center" markdown="1">
 

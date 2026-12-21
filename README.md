@@ -9,8 +9,7 @@
 
 <p align="center"><b>開發中，預計不久後上架</b></p>
 
-<p align="center">現在就能試用：<b><a href="https://app.scanoo.workers.dev">app.scanoo.workers.dev</a></b><br>
-不用註冊，打開就能掃描。可以加入手機主畫面，沒有網路也能用。</p>
+<p align="center">網頁版目前只開放受邀的人試用，上架後就能下載。</p>
 
 <div align="center" markdown="1">
 
